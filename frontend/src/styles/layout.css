@@ -1,0 +1,414 @@
+/* ===== LAYOUT ===== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+
+  width: 220px;
+
+  flex-shrink: 0;
+
+  height: 100vh;
+
+  background:
+    linear-gradient(180deg, #4f46e5, #7c3aed);
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px;
+
+  position: sticky;
+  top: 0;
+}
+
+/* ===== LINKS ===== */
+.sidebar a {
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  text-decoration: none;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  margin: 5px 0;
+
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.sidebar .active {
+
+  background: white;
+
+  color: #4f46e5;
+
+  font-weight: 600;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  margin-bottom: 20px;
+}
+
+/* ===== LOGOUT ===== */
+.logout {
+  margin-top: auto;
+  background: rgba(239, 68, 68, 0.25);
+  border: 2px solid rgba(239, 68, 68, 0.7);
+  padding: 12px 16px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;        /* thoda bada */
+  font-weight: 700;
+  letter-spacing: 1px;    /* letters spread */
+  text-transform: uppercase; /* LOGOUT */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.3s;
+  width: 100%;            /* full width */
+}
+
+.logout:hover {
+  background: #ef4444;
+  border-color: #ef4444;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.5);
+}
+
+.logout:active {
+  transform: translateY(0px);
+}
+
+/* ===== MAIN ===== */
+.main {
+
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  background: #f5f5f5;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 25px;
+
+  background: rgba(255,255,255,0.8);
+
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid #eee;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  gap: 15px;
+}
+
+/* ===== SEARCH ===== */
+.search-box {
+
+  width: 280px;
+
+  flex: 1;
+}
+
+.search-box input {
+
+  width: 100%;
+
+  padding: 10px 15px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background: #f3f4f6;
+
+  outline: none;
+
+  font-size: 14px;
+
+  color: #111827;
+}
+
+.search-box input::placeholder {
+  color: #6b7280;
+}
+
+/* ===== PROFILE ===== */
+.profile {
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+/* ===== AVATAR ===== */
+.avatar {
+
+  width: 40px;
+  height: 40px;
+
+  background:
+    linear-gradient(45deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+/* ===== USER INFO ===== */
+.user-info .name {
+  margin: 0;
+  font-weight: 600;
+}
+
+.user-info .role {
+
+  font-size: 12px;
+
+  color: gray;
+}
+
+/* ===== CONTENT ===== */
+.content,
+.events-content,
+.myevents-content,
+.myclubs-content {
+
+  width: 100%;
+
+  padding: 10px 15px;
+}
+
+/* ===== RESPONSIVE GRIDS ===== */
+.cards,
+.clubs-grid,
+.events-grid,
+.myclubs-grid,
+.myevents-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+}
+
+/* ===== CARD STYLING ===== */
+.card,
+.club-card,
+.event-card,
+.myclub-card,
+.myevent-card {
+
+  background: rgba(255,255,255,0.8);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+}
+
+.card:hover,
+.club-card:hover,
+.event-card:hover,
+.myclub-card:hover,
+.myevent-card:hover {
+
+  transform: translateY(-4px);
+}
+
+/* ===== IMAGES ===== */
+img {
+
+  width: 100%;
+
+  height: auto;
+
+  object-fit: cover;
+}
+
+/* ===== MOBILE MENU BUTTON ===== */
+.menu-btn {
+  display: none;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  overflow-x: hidden;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  /* MENU BUTTON */
+  .menu-btn {
+
+    display: block;
+
+    position: fixed;
+
+    top: 15px;
+    left: 15px;
+
+    z-index: 1100;
+  }
+
+  /* SIDEBAR */
+  .sidebar {
+
+    width: 220px;
+
+    height: 100vh;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    transform: translateX(-100%);
+
+    transition: 0.3s;
+
+    z-index: 1000;
+
+    overflow-y: auto;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  /* MAIN */
+  .main {
+
+    width: 100%;
+
+    margin-left: 0;
+  }
+
+  /* NAVBAR */
+  .navbar {
+
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 12px 15px;
+
+    gap: 10px;
+  }
+
+  /* SEARCH */
+  .search-box {
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+
+  /* HIDE USER INFO */
+  .user-info {
+    display: none;
+  }
+
+  /* CONTENT */
+  .content,
+  .events-content,
+  .myevents-content,
+  .myclubs-content {
+
+    padding: 10px;
+  }
+
+  /* SINGLE COLUMN */
+  .cards,
+  .clubs-grid,
+  .events-grid,
+  .myclubs-grid,
+  .myevents-grid {
+
+    grid-template-columns: 1fr !important;
+
+    gap: 15px;
+  }
+
+  /* CARDS */
+  .card,
+  .club-card,
+  .event-card,
+  .myclub-card,
+  .myevent-card {
+
+    width: 100%;
+
+    min-height: auto;
+
+    text-align: center;
+  }
+
+  /* SMALLER ICONS */
+  .card img {
+
+    width: 50px;
+
+    height: 50px;
+  }
+
+  /* TITLES */
+  .dashboard-title {
+
+    font-size: 18px;
+  }
+
+}

@@ -1,0 +1,207 @@
+/* ===== MAIN ===== */
+.myclubs-content {
+
+  padding: 30px;
+
+  text-align: center;
+
+  width: 100%;
+
+  max-width: 1200px;
+
+  margin: auto;
+}
+
+/* ===== TITLE ===== */
+.myclubs-title {
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  margin-bottom: 25px;
+
+  color: #111827;
+}
+
+/* ===== GRID ===== */
+.myclubs-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 25px;
+
+  width: 100%;
+}
+
+/* ===== CARD ===== */
+.myclub-card {
+
+  background: rgba(255,255,255,0.88);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+
+  text-align: center;
+
+  padding-bottom: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  min-height: 280px;
+}
+
+.myclub-card:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.myclub-img {
+
+  width: 100%;
+
+  height: 170px;
+
+  object-fit: cover;
+
+  transition: 0.3s;
+}
+
+.myclub-card:hover .myclub-img {
+
+  transform: scale(1.04);
+}
+
+/* ===== TITLE ===== */
+.myclub-card h3 {
+
+  margin: 15px 0;
+
+  font-size: 20px;
+
+  color: #111827;
+
+  padding: 0 10px;
+}
+
+/* ===== BUTTON ===== */
+.leave-btn {
+
+  background:
+    linear-gradient(45deg, #ef4444, #dc2626);
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 22px;
+
+  border-radius: 25px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  width: 110px;
+
+  margin: auto;
+}
+
+.leave-btn:hover {
+
+  transform: scale(1.05);
+
+  opacity: 0.92;
+}
+
+/* ===== EMPTY ===== */
+.empty {
+
+  margin-top: 20px;
+
+  font-size: 18px;
+
+  color: #6b7280;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+  .myclubs-content {
+
+    padding: 15px;
+  }
+
+  .myclubs-title {
+
+    font-size: 22px;
+  }
+
+  .myclubs-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .myclub-card {
+
+    width: 100%;
+
+    min-height: auto;
+  }
+
+  .myclub-img {
+
+    height: 160px;
+  }
+
+  .myclub-card h3 {
+
+    font-size: 18px;
+  }
+
+  .leave-btn {
+
+    width: 100px;
+
+    padding: 9px 16px;
+  }
+
+}
+
+/* ===== EXTRA SMALL DEVICES ===== */
+@media (max-width: 480px) {
+
+  .myclubs-title {
+
+    font-size: 20px;
+  }
+
+  .myclub-img {
+
+    height: 150px;
+  }
+
+}

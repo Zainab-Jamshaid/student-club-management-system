@@ -1,0 +1,11 @@
+package com.club.repository;
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.club.model.Student;
+
+public interface StudentRepository extends JpaRepository<Student, Long> {
+    Student findByEmail(String email);
+    boolean existsByEmail(String email);
+    List<Student> findByNameContainingIgnoreCase(String name);
+}

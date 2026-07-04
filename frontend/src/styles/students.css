@@ -1,0 +1,195 @@
+/* ===== STUDENTS CONTENT ===== */
+.students-content {
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 25px;
+
+  width: 100%;
+}
+
+/* ===== SEARCH BOX ===== */
+.students-search {
+
+  width: 100%;
+
+  padding: 13px 16px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background: #f3f4f6;
+
+  margin-bottom: 20px;
+
+  font-size: 14px;
+
+  color: #111827;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.students-search:focus {
+
+  box-shadow:
+    0 0 10px rgba(99,102,241,0.2);
+
+  background: white;
+}
+
+.students-search::placeholder {
+
+  color: #6b7280;
+}
+
+/* ===== TABLE WRAPPER ===== */
+.table-wrapper {
+
+  width: 100%;
+
+  overflow-x: auto;
+
+  border-radius: 16px;
+}
+
+/* ===== TABLE ===== */
+.students-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background: rgba(255,255,255,0.9);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== HEAD ===== */
+.students-table th {
+
+  background:
+    linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  padding: 14px;
+
+  text-align: left;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+/* ===== CELLS ===== */
+.students-table td {
+
+  padding: 14px;
+
+  border-bottom: 1px solid #eee;
+
+  color: #374151;
+
+  font-size: 14px;
+}
+
+/* ===== ROW HOVER ===== */
+.students-table tr:hover {
+
+  background: #f9fafb;
+}
+
+/* ===== NAME BADGE ===== */
+.name-badge {
+
+  background: #eef2ff;
+
+  padding: 6px 12px;
+
+  border-radius: 12px;
+
+  font-weight: 500;
+
+  color: #4338ca;
+
+  display: inline-block;
+}
+
+/* ===== EMPTY ===== */
+.empty {
+
+  text-align: center;
+
+  padding: 25px;
+
+  color: #6b7280;
+
+  font-size: 16px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+  .students-content {
+
+    padding: 15px;
+  }
+
+  .students-search {
+
+    padding: 12px 14px;
+
+    font-size: 13px;
+  }
+
+  .students-table th,
+  .students-table td {
+
+    padding: 10px;
+
+    font-size: 13px;
+  }
+
+  .name-badge {
+
+    padding: 5px 10px;
+
+    font-size: 12px;
+  }
+
+}
+
+/* ===== EXTRA SMALL ===== */
+@media (max-width: 480px) {
+
+  .students-content {
+
+    padding: 10px;
+  }
+
+  .students-search {
+
+    font-size: 12px;
+  }
+
+  .students-table th,
+  .students-table td {
+
+    font-size: 12px;
+
+    padding: 8px;
+  }
+
+}

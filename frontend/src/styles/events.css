@@ -1,0 +1,193 @@
+/* ===== EVENTS CONTENT ===== */
+.events-content {
+
+  padding: 20px;
+
+  text-align: center;
+
+  width: 100%;
+}
+
+/* ===== TITLE ===== */
+.events-title {
+
+  font-size: 28px;
+
+  margin-bottom: 20px;
+
+  color: #111827;
+}
+
+/* ===== GRID ===== */
+.events-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 25px;
+
+  width: 100%;
+}
+
+/* ===== CARD ===== */
+.event-card {
+
+  background: rgba(255,255,255,0.85);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  padding-bottom: 20px;
+
+  transition: 0.3s;
+
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+}
+
+.event-card:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.event-card img {
+
+  width: 100%;
+
+  height: 180px;
+
+  object-fit: cover;
+}
+
+/* ===== TEXT ===== */
+.event-card h3 {
+
+  margin: 15px 0 5px;
+
+  font-size: 22px;
+
+  color: #111827;
+}
+
+.desc {
+
+  color: #666;
+
+  font-size: 14px;
+
+  padding: 0 12px;
+
+  margin-bottom: 10px;
+}
+
+.date {
+
+  font-size: 13px;
+
+  color: #999;
+
+  margin-bottom: 15px;
+}
+
+/* ===== BUTTON ===== */
+.event-card button {
+
+  background:
+    linear-gradient(45deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 25px;
+
+  cursor: pointer;
+
+  width: 120px;
+
+  margin: auto;
+
+  transition: 0.3s;
+}
+
+.event-card button:hover {
+
+  opacity: 0.9;
+
+  transform: scale(1.03);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+  .events-content {
+
+    padding: 10px;
+  }
+
+  .events-title {
+
+    font-size: 22px;
+  }
+
+  .events-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .event-card {
+
+    width: 100%;
+  }
+
+  .event-card img {
+
+    height: 160px;
+  }
+
+  .event-card h3 {
+
+    font-size: 20px;
+  }
+
+  .desc {
+
+    font-size: 13px;
+  }
+
+  .date {
+
+    font-size: 12px;
+  }
+
+  .event-card button {
+
+    width: 100px;
+
+    padding: 9px 15px;
+  }
+
+}

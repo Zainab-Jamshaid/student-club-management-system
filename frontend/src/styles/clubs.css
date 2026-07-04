@@ -1,0 +1,206 @@
+/* ===== CLUBS GRID ===== */
+.clubs-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 25px;
+
+  width: 100%;
+}
+
+/* ===== CLUB CARD ===== */
+.club-card {
+
+  background: rgba(255,255,255,0.85);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+
+  width: 100%;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+}
+
+/* ===== HOVER ===== */
+.club-card:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.club-image {
+
+  width: 100%;
+
+  height: 180px;
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+/* ===== IMAGE FIT ===== */
+.club-image img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.3s;
+}
+
+.club-card:hover img {
+
+  transform: scale(1.05);
+}
+
+/* ===== BODY ===== */
+.club-body {
+
+  padding: 15px;
+
+  text-align: center;
+}
+
+/* ===== TITLE ===== */
+.club-body h3 {
+
+  font-size: 22px;
+
+  margin-bottom: 12px;
+
+  color: #111827;
+}
+
+/* ===== BADGE ===== */
+.badge {
+
+  position: absolute;
+
+  top: 10px;
+  left: 10px;
+
+  background: #6c63ff;
+
+  color: white;
+
+  padding: 5px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: 500;
+}
+
+/* ===== INFO ===== */
+.club-info {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 10px;
+}
+
+/* ===== BUTTON ===== */
+.join-btn {
+
+  margin-top: 10px;
+
+  width: 100%;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(45deg, #6c63ff, #8e2de2);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+
+  opacity: 0.9;
+
+  transform: scale(1.02);
+}
+
+.join-btn:disabled {
+
+  background: #9ca3af;
+
+  cursor: not-allowed;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+  .clubs-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .club-card {
+
+    width: 100%;
+  }
+
+  .club-image {
+
+    height: 160px;
+  }
+
+  .club-body {
+
+    padding: 12px;
+  }
+
+  .club-body h3 {
+
+    font-size: 20px;
+  }
+
+  .join-btn {
+
+    padding: 9px;
+  }
+
+}
